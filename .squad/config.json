@@ -1,0 +1,21 @@
+{
+  "watch": {
+    "interval": 10,
+    "execute": true,
+    "account-health-gate": true,
+    "ticket-intake-router": {
+      "maxItems": 3,
+      "tierOrder": ["strategic", "enterprise", "growth"],
+      "severityOrder": ["critical", "high", "medium"],
+      "allowedRegions": ["EMEA", "NA"]
+    },
+    "customer-follow-up-drafts": true,
+    "renewal-risk-digest": {
+      "riskThreshold": 70,
+      "includeExpansionSignals": true
+    },
+    "optional-crm-sync": {
+      "webhookEnv": "CUSTOMER_SUCCESS_CRM_WEBHOOK"
+    }
+  }
+}

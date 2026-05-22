@@ -1,0 +1,5 @@
+node_modules/
+.squad/ralph-circuit-breaker.json
+.squad/state/
+output/
+*.log

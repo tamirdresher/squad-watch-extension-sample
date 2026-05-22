@@ -1,0 +1,89 @@
+{
+  "accounts": [
+    {
+      "name": "Northwind Traders",
+      "tier": "strategic",
+      "health": "red",
+      "riskScore": 86,
+      "renewalDate": "2026-06-30",
+      "executiveSponsor": "Avery",
+      "expansionSignal": "Security team asked for enterprise rollout guidance after two delayed escalations."
+    },
+    {
+      "name": "Contoso Retail",
+      "tier": "enterprise",
+      "health": "yellow",
+      "riskScore": 72,
+      "renewalDate": "2026-07-15",
+      "executiveSponsor": "Marco",
+      "expansionSignal": "Field team opened a pilot request for two more regions."
+    },
+    {
+      "name": "Fabrikam Labs",
+      "tier": "growth",
+      "health": "green",
+      "riskScore": 34,
+      "renewalDate": "2026-10-01",
+      "executiveSponsor": "Nina",
+      "expansionSignal": "Champion asked for enablement material."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "CS-101",
+      "account": "Northwind Traders",
+      "title": "Executive sponsor wants a mitigation plan before Friday",
+      "tier": "strategic",
+      "severity": "critical",
+      "region": "EMEA",
+      "status": "new",
+      "notes": "Customer has two unresolved escalations and a renewal in 40 days."
+    },
+    {
+      "id": "CS-102",
+      "account": "Contoso Retail",
+      "title": "Pilot team needs rollout checklist for regional launch",
+      "tier": "enterprise",
+      "severity": "high",
+      "region": "NA",
+      "status": "new",
+      "notes": "Expansion signal, but support confidence is shaky."
+    },
+    {
+      "id": "CS-103",
+      "account": "Fabrikam Labs",
+      "title": "Champion requested onboarding deck refresh",
+      "tier": "growth",
+      "severity": "medium",
+      "region": "EMEA",
+      "status": "new",
+      "notes": "Good opportunity for a lightweight follow-up."
+    },
+    {
+      "id": "CS-104",
+      "account": "Tailspin Toys",
+      "title": "Procurement asked for contract metadata",
+      "tier": "enterprise",
+      "severity": "medium",
+      "region": "APAC",
+      "status": "new",
+      "notes": "Out of the configured sample regions, so it should not be selected."
+    }
+  ],
+  "completedWork": [
+    {
+      "account": "Northwind Traders",
+      "title": "Prepared escalation summary",
+      "owner": "Priya",
+      "followUp": "We summarized the two active escalations, identified the owner for each mitigation, and will send a Friday checkpoint with dates attached.",
+      "internalNote": "Needs executive tone. Do not bury the renewal risk under process language."
+    },
+    {
+      "account": "Contoso Retail",
+      "title": "Drafted pilot rollout checklist",
+      "owner": "Nina",
+      "followUp": "We drafted the regional launch checklist and highlighted the three decisions needed before the pilot can expand safely.",
+      "internalNote": "Good expansion signal, but only if support confidence improves."
+    }
+  ]
+}

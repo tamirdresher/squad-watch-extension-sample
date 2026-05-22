@@ -1,0 +1,29 @@
+{
+  "agents": [
+    {
+      "name": "Avery",
+      "role": "Account Health Lead",
+      "charter": ".squad/agents/avery/charter.md"
+    },
+    {
+      "name": "Priya",
+      "role": "Support Triage Lead",
+      "charter": ".squad/agents/priya/charter.md"
+    },
+    {
+      "name": "Marco",
+      "role": "Renewal Risk Lead",
+      "charter": ".squad/agents/marco/charter.md"
+    },
+    {
+      "name": "Nina",
+      "role": "Customer Comms Lead",
+      "charter": ".squad/agents/nina/charter.md"
+    },
+    {
+      "name": "Dana",
+      "role": "CRM Hygiene Lead",
+      "charter": ".squad/agents/dana/charter.md"
+    }
+  ]
+}

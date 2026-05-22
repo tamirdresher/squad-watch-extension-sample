@@ -1,0 +1,13 @@
+{
+  "name": "squad-watch-extension-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A Customer Success Squad sample that demonstrates external squad watch capabilities.",
+  "scripts": {
+    "demo": "node scripts/run-sample-round.mjs",
+    "validate": "node scripts/validate-capabilities.mjs",
+    "test": "npm run validate && npm run demo"
+  },
+  "devDependencies": {}
+}
